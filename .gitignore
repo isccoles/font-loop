@@ -1,0 +1,16 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+dist/
+*.xcarchive
+.DS_Store
+
+# Never commit font files
+*.otf
+*.ttf
+*.ttc
+*.otc
+*.woff
+*.woff2
