@@ -90,12 +90,7 @@ The project signs the app to run locally, so no Apple Developer account is neede
 GitHub builds Font Loop automatically on a Mac runner (`.github/workflows/build.yml`):
 
 * Every push to `main` builds the app. The DMG and zip are kept on the workflow run's page under **Artifacts**.
-* Pushing a version tag publishes a release:
-
-```bash
-git tag v0.1.1
-git push origin v0.1.1
-```
+* To publish a new release, change the number in the `VERSION` file (for example to `0.1.1`) and push to `main`. The build tags it `v0.1.1` and publishes the release with the DMG and zip.
 
 ## Project layout
 
